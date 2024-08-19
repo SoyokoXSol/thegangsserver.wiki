@@ -5,7 +5,7 @@ It's a cold january day on January 17, 2024 and everything looks like it's going
 
 After these two incidents started about 2 minutes apart, The Gangs Server Security dashboard was breached and hacked. They altered join security measures to let in hundreds of spam accounts in and tried to destroy the WHOIS infostructure. 
 
-## The Turn Of The Tide
+### The Turn Of The Tide
 The attackers lost access to the dashboard 3 minutes after they breached it and all 763 spam accounts were banned 5 minutes after they joined. Their IP addresses were logged and blacklisted and The Gangs Server went under lockdown. 
 
 ## How Did This Happen?
