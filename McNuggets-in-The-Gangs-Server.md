@@ -7,6 +7,7 @@ McNuggets decided to start spamming and sending messages that contain racial slu
 
 Many say that McNuggets tried to raid that night. Although this is not confirmed that this was his intention, he received a big amount of hate after this incident. A couple hours after this incident, Epic Failure, an official, was informed that he must remove McNuggets from one of his servers he owns because McNuggets was blacklisted. Shortly after this message was sent, McNuggets was banned from the server.
 
+## McNugget's Second Return
 McNuggets stayed banned until August 14, 2024, when The Gangs Server decided to unban users that we're unfairly banned or don't have enough information against them. They had specific requirements to be unbanned, and McNuggets met those.
 
 When McNuggets got unbanned, members in The Gangs Server were furious. Some spam reported him using the /report feature, others tried to spam report messages he sent in The Gangs Server as an attempt to get his Discord account disabled.
