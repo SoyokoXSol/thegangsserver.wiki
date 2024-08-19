@@ -5,8 +5,10 @@ It's a cold january day on January 17, 2024 and everything looks like it's going
 
 After these two incidents started about 2 minutes apart, The Gangs Server Security dashboard was breached and hacked. They altered join security measures to let in hundreds of spam accounts in and tried to destroy the WHOIS infostructure. 
 
+## The Turn Of The Tide
 The attackers lost access to the dashboard 3 minutes after they breached it and all 763 spam accounts were banned 5 minutes after they joined. Their IP addresses were logged and blacklisted and The Gangs Server went under lockdown. 
 
+## How Did This Happen?
 But how did this happen? How were the attackers able to breach one of the most secure Discord servers on the platform? That's what we're looking to answer today.
 
 Looking back to the API requests on January 17, 2024, we can see that the attackers made over 81,000,000 requests from various different proxies to The Gangs Server WHOIS API. This was a severe DDOS attack. The Gangs Server planned to switch the core infrastructure on January 24, 2024 to Discadia due to security concerns like these, but the change wasn't quite done yet. By flooding The Gangs Server with requests and intercepting members connections, they spoofed invite links, they created ghost members, and they breached the security dashboard and raided.
