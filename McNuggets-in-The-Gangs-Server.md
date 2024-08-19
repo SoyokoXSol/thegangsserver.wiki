@@ -12,7 +12,7 @@ McNuggets stayed banned until August 14, 2024, when The Gangs Server decided to 
 
 When McNuggets got unbanned, members in The Gangs Server were furious. Some spam reported him using the /report feature, others tried to spam report messages he sent in The Gangs Server as an attempt to get his Discord account disabled.
 
-### Vandalism 
+### Profile Vandalism 
 Shortly after he joined, his profile was vandalized making his nickname, "I'm gay I really love men" a homophobic nickname. A little while after this change was done, McNuggets noticed and left The Gangs Server. Members were enthusiastic about his leave and some even celebrated.
 
 Some even tried to go farther by sending him Malware in an attempt to hack his device and nuke his Discord account. So far, McNugget's Discord account has not been hacked.
