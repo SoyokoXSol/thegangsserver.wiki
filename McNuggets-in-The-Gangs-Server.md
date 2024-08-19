@@ -2,6 +2,7 @@
 
 On Thursday, July 31, 2024 around 10 PM ET, a user who goes by the name of McNuggets joined The Gangs Server. Upon joining, he applied for staff and was chatting like usual, although this would take a very dark turn.
 
+## The Raid
 McNuggets decided to start spamming and sending messages that contain racial slurs or insults. McNuggets was blocked by AutoMod over 25 times, but he managed to bypass AutoMod and started sending very offensive messages. About 6 minutes into McNuggets doing this, he was banned from The Gangs Server and put on a temporary blacklist for The Gangs Server Network to investigate.
 
 Many say that McNuggets tried to raid that night. Although this is not confirmed that this was his intention, he received a big amount of hate after this incident. A couple hours after this incident, Epic Failure, an official, was informed that he must remove McNuggets from one of his servers he owns because McNuggets was blacklisted. Shortly after this message was sent, McNuggets was banned from the server.
