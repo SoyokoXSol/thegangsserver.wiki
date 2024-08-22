@@ -1,4 +1,5 @@
-**This article explains how a Discord user named McNuggets is hated in The Gangs Server. This is for informational purposes only and we ask you to please not harass anyone mentioned in this article.**
+> [!WARNING]
+> **This article explains how a Discord user named McNuggets is hated in The Gangs Server. This is for informational purposes only and we ask you to please not harass anyone mentioned in this article.**
 
 On Thursday, July 31, 2024 around 10 PM ET, a user who goes by the name of McNuggets joined The Gangs Server. Upon joining, he applied for staff and was chatting like usual, although this would take a very dark turn.
 
