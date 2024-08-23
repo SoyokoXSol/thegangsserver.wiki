@@ -12,7 +12,7 @@ The attackers lost access to the dashboard 3 minutes after they breached it and 
 But how did this happen? How were the attackers able to breach one of the most secure Discord servers on the platform? That's what we're looking to answer today.
 
 > [!NOTE]
-> **This was a massive DDOS attack. It's peak was at 9:28 PM ET, when it reached over 50 million requests per second.**
+> **This was a massive DDOS attack. It's peak was at 9:28 PM ET, when it reached over 50 million requests per second. Most average DDOS attacks attacks stay below 50,000 requests per second**
 
 Looking back to the API requests on January 17, 2024, we can see that the attackers made over 141,000,000 requests from various different proxies to The Gangs Server WHOIS API. This was a severe DDOS attack. The Gangs Server planned to switch the core infrastructure on January 24, 2024 to Discadia due to security concerns like these, but the change wasn't quite done yet. By flooding The Gangs Server with requests and intercepting members connections, they spoofed invite links, they created ghost members, and they breached the security dashboard and raided.
 
