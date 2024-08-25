@@ -75,7 +75,7 @@ In this example, I got banned for potentially fraudulent activity. Potentially f
 Just seconds after the first message is sent, you’ll be banned from The Gangs Server and receive this message from Roxomaner. This message explains why you got banned, along with a link to the appeal server.
 
 > [!NOTE] 
-> **If you uploaded SCAM content, or are blacklisted, you will be banned without receiving any messages or being sent a link to a support server.**
+> **If you uploaded CSAM content, or are blacklisted, you will be banned without receiving any messages or being sent a link to a support server.**
 
 The message consists of 2 different sections. One called details, another called appeals. The details section contains 6 different details about why you were banned. They include the reason the moderator put, the exact Guideline you broke, evidence of what you did posted that broke Guidelines, the time it was reviewed and the time they banned you, and also who banned you.
 
