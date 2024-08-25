@@ -56,7 +56,7 @@ Sending Child Sexual Abuse Material (CSAM) will have two outcomes. The first out
 
 Both Discord and The Gangs Server use PhotoDNA. PhotoDNA is a database collection of Child Sexual Abuse Material (CSAM). When you send a video that matches a record in the PhotoDNA database, you’ll most likely be instantly banned from The Gangs Server and Discord. The Gangs Server has set up a security system that bans and blacklists you as soon as your attachment uploads and it matches the PhotoDNA database. 
 
-If you decide to send CSAM, you’re permanently banned from The Gangs Server. The Gangs Server has made it clear that they do not offer appeals to the perpetrators that upload CSAM content. The Gangs Server will also work with NCMEC (National Center for Missing and Exploited Children) to subsequently arrest the perpetrators.
+If you decide to send CSAM, you’re permanently banned from The Gangs Server. The Gangs Server has made it clear that they do not offer appeals to the perpetrators that upload CSAM content. The Gangs Server will also work with NCMEC (National Center for Missing and Exploited Children) to subsequently perpetrators who upload this content in The Gangs Sever.
 
 ## Now, What Happens When You Get Banned From The Gangs Server?
 You’ll usually receive two automated DMs. One is like a last second warning before disaster strikes.
