@@ -4,7 +4,7 @@
 
 Role Name | Amount Awarded| Obtainable? | Description |
 -- | -- | -- | -- 
-Early Supporter |   | ❌ | Joined The Gangs Server before October 
+Early Supporter | 11 | ❌ | Joined The Gangs Server before October 1, 2023
 A clown, for a limited time |   | ❌ | Unlock all Lootbox rewards during the Discord April Fools event and select the avatar decoration as your main decoration
 
 
