@@ -30,7 +30,13 @@ Allied Representative | 2 | ✅ | In charge of promoting The Gangs Server, talki
 Ambassador | 0 | ⏸️ | Tasked to greet new members and answer any questions or queries made by members. Has same permissions as Staff Assistant. The ambassador applications are currently paused, but can still be obtained by a failed staff application.
 Retired Staff | 5 | ✅ | They are no longer a staff member in The Gangs Server, but they were at some point. Can be obtained by resigning, and sometimes being demoted for inactivity. Has same permissions as Staff Assistant.
 
+# Normal Roles
+**These are exclusive roles that can be obtained for a certain purpose.**
 
-
+Role Name | Amount Awarded| Obtainable? | Description |
+-- | -- | -- | -- 
+Noted Member | 16 | ✅ | Be either a friend or a noted contributor to The Gangs Server. 
+Partners | 12 | ⏸️ | Partner with The Gangs Server. New applications have been paused as of August 27, 2024, but applications will reopen on September 8, 2024. 
+Noted Member | 16 | ✅ | Be either a friend or a noted contributor to The Gangs Server. 
 
 ❌
