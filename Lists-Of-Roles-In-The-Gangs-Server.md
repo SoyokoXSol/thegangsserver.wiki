@@ -13,14 +13,22 @@ Christmas 2023 | 51 | ❌ | Joined The Gangs Server before December 26, 2023 at 
 Easter 2024 | 154 | ❌ | Joined The Gangs Server before March 31, 2024 at 11 PM ET. Part of The Gangs Server Easter Event 2023.
 1 Year Veteran | 322 | ❌ | Joined The Gangs Server before August 16, 2024 at 12 AM ET. Part of The Gangs Server 1 Year Anniversary event. 
 
-# Obtainable Roles
-**These roles are obtainable. You can currently still be awarded them in The Gangs Server.
+# Staff Roles
+**These roles are staff roles. You can currently still be awarded them in The Gangs Server.**
 
 Role Name | Amount Awarded| Obtainable? | Description |
 -- | -- | -- | -- 
-Chief Executive Operator | 1 | ✅ | Signed up to the Sussy McMuffin Raid event before April 30, 2024. Free McMuffins for everybody!
-
-
+Chief Executive Operator | 1 | ✅ | Have the server owner crown next to your name. Reserved for the owner of The Gangs Server.
+Chief Staff Officer | 1 | ✅ | Be in charge of the staff in The Gangs Server. Reserved and limited to only 1 user at a time.
+Chief Relations Officer | 1 | ✅ | Be in charge of partnerships and public relations in The Gangs Server. Reserved and limited to only 1 user at a time.
+Chief Security Officer | 1 | ✅ | Be in charge of Trust & Safety in The Gangs Server. Reserved and limited to only 1 user at a time.
+Administration Team | 1 | ✅ | An administrator of The Gangs Server. Can manage channels, roles, general server, messages, users, and more.
+Moderation Team | 1 | ✅ | A moderator of The Gangs Server. In charge of keeping channels and server family friendly. Can manage messages, users, and more.
+Trial Moderator | 0 | ✅ | You're being tested to see if you can be a moderator in The Gangs Server. This can last up to a month. Can manage messages, and some users.
+Staff Assistant | 4 | ✅ | An assistant to staff members. Can be obtained by an accepted application and that they've passed the quiz. Can manage users, but limited.
+Allied Representative | 2 | ✅ | In charge of promoting The Gangs Server, talking about The Gangs Server to potential partners, and answering member queries. Has same permissions as Staff Assistant. Can be obtained by an accepted application.
+Ambassador | 0 | ⏸️ | Tasked to greet new members and answer any questions or queries made by members. Has same permissions as Staff Assistant. The ambassador applications are currently paused, but can still be obtained by a failed staff application.
+Retired Staff | 5 | ✅ | They are no longer a staff member in The Gangs Server, but they were at some point. Can be obtained by resigning, and sometimes being demoted for inactivity. Has same permissions as Staff Assistant.
 
 
 
