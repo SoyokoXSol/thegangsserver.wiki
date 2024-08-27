@@ -13,6 +13,12 @@ Christmas 2023 | 51 | ❌ | Joined The Gangs Server before December 26, 2023 at 
 Easter 2024 | 154 | ❌ | Joined The Gangs Server before March 31, 2024 at 11 PM ET. Part of The Gangs Server Easter Event 2023.
 1 Year Veteran | 322 | ❌ | Joined The Gangs Server before August 16, 2024 at 12 AM ET. Part of The Gangs Server 1 Year Anniversary event. 
 
+# Obtainable Roles
+**These roles are obtainable. You can currently still be awarded them in The Gangs Server.
+
+Role Name | Amount Awarded| Obtainable? | Description |
+-- | -- | -- | -- 
+Chief Executive Operator | 1 | ✅ | Signed up to the Sussy McMuffin Raid event before April 30, 2024. Free McMuffins for everybody!
 
 
 
