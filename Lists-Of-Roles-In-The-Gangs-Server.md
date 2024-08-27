@@ -1,3 +1,5 @@
-| Role Name  |  |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
+# Legacy Roles
+**These roles are legacy roles. They can no longer be obtained.**
+| Role Name  |  |Description | 
+| ------------- | ------------- | ------------- |
+| Content Cell  | Content Cell  |Content Cell |
