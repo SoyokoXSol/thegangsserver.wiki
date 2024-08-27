@@ -4,6 +4,8 @@
 
 Role Name | Amount Awarded| Obtainable? | Description |
 -- | -- | -- | -- 
-Completed a Quest |   | ✅ | When completing a quest from the gift inventory tab 
+Early Supporter |   | ❌ | Joined The Gangs Server before October 
 A clown, for a limited time |   | ❌ | Unlock all Lootbox rewards during the Discord April Fools event and select the avatar decoration as your main decoration
 
+
+❌
