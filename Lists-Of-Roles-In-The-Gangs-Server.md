@@ -37,7 +37,7 @@ Role Name | Amount Awarded| Obtainable? | Description |
 -- | -- | -- | -- 
 Noted Member | 16 | ✅ | Be either a friend or a noted contributor to The Gangs Server. 
 Partners | 12 | ⏸️ | Partner with The Gangs Server. New applications have been paused as of August 27, 2024, but applications will reopen on September 8, 2024. 
-Touches Grass Everyday | 1 | ✅ | Touch grass at least 100 times in in #the-chat-where-we-touch-grass channel. 
+Touches Grass Everyday | 1 | ✅ | Touch grass at least 100 times across 30 separate days in in #the-chat-where-we-touch-grass channel. 
 
 
 
