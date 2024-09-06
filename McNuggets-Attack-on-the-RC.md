@@ -2,7 +2,8 @@
 > [!WARNING]
 > **This article explains how a Discord user named McNuggets attacked the RC on August 21, 2024 as an attempt to turn the tides against The Roxomaner Asian Rizz Campaign. This is for informational purposes only and we ask you to please not harass anyone mentioned in this article.**
 
-> [!NOTE] **This page is not related to The Gangs Server itself. Articles like this one will deprecate into a new GitHub wiki by October 2024.**
+> [!NOTE] 
+> **This page is not related to The Gangs Server itself. Articles like this one will deprecate into a new GitHub wiki by October 2024.**
 
 The August 19 Attacks were the first direct attacks to members and official organizers of The Roxomaner Asian Rizz Campaign. It was a direct attack against the campaign and members of it. 
 
