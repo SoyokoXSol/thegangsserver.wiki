@@ -3,6 +3,9 @@
 > [!IMPORTANT]
 > **This article goes over individuals that are underage. Sensitive information, (like PII) will not be disclosed or shared in this article.**
 
+> [!NOTE] 
+> **This page is not related to The Gangs Server itself. Articles like this one will deprecate into a new GitHub wiki by October 2024. [Learn more](https://github.com/SoyokoXSol/thegangsserver/wiki/Deprecating-Articles-Into-a-Separate-GitHub-wiki)**
+
 > [!NOTE]
 > **Information disclosed in this article are changing constantly. Updates to all information in this article may be updated with or without notice.**
 
