@@ -11,7 +11,7 @@ Many statistics and charts of Roxomaner's interest overtime have surfaced online
 > [!NOTE]
 > **Data from September 8 - 14 is currently incomplete and may be inaccurate. These are statistics for search trends about Roxomaner, and do not cover any other sources.**
 
-As shown above, Roxomaner's popularity peaked in the first year of July, with it reaching an all time low from August 18 - 24, 2024. The dip is for many reasons that we will explain below.
+As shown above, Roxomaner's popularity peaked in the first month of July, with it reaching an all time low from August 18 - 24, 2024. The dip is for many reasons that we will explain below.
 
 ### Roxomaner Asian Rizz is losing popularity
 One of the biggest things that most people think when they think of Roxomaner is Roxomaner Asian Rizz. Roxomaner Asian Rizz has played a key role in his popularity since at least June 2024. Recently, though, less edits have been posted and less people seem to be talking about it. It's an estimated **37%** decrease from the peak time.
