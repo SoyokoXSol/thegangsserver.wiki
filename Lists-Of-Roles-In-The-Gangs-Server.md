@@ -10,7 +10,7 @@ Halloween 2023 | 27 | ❌ | Joined The Gangs Server before November 1, 2023 at 1
 Thanksgiving 2023 | 38 | ❌ | Joined The Gangs Server before November 24, 2023 at 12 AM ET. Part of The Gangs Server Thanksgiving Event 2023.
 Christmas 2023 | 51 | ❌ | Joined The Gangs Server before December 26, 2023 at 12 AM ET. Part of The Gangs Server Christmas Event 2023.
 2023 Veteran | 83 | ❌ | Joined The Gangs Server before January 1, 2024 at 12 AM ET. Part of The Gangs Server New Years Event 2023.
-Easter 2024 | 154 | ❌ | Joined The Gangs Server before March 31, 2024 at 11 PM ET. Part of The Gangs Server Easter Event 2023.
+Easter 2024 | 154 | ❌ | Joined The Gangs Server before March 31, 2024 at 11 PM ET. Part of The Gangs Server Easter Event 2024.
 1 Year Veteran | 322 | ❌ | Joined The Gangs Server before August 16, 2024 at 12 AM ET. Part of The Gangs Server 1 Year Anniversary event. 
 
 # Staff Roles
@@ -36,9 +36,9 @@ Retired Staff | 5 | ✅ | They are no longer a staff member in The Gangs Server,
 Role Name | Amount Awarded| Obtainable? | Description |
 -- | -- | -- | -- 
 Noted Member | 16 | ✅ | Be either a friend or a noted contributor to The Gangs Server. 
-Partners | 12 | ⏸️ | Partner with The Gangs Server. New applications have been paused as of August 27, 2024, but applications will reopen on September 8, 2024. 
+Partners | 12 | ⏸️ | Partner with The Gangs Server. New applications have been paused as of August 27, 2024, but applications will reopen on December 1, 2024. 
 Touches Grass Everyday | 1 | ✅ | Touch grass at least 100 times across 30 separate days in in #the-chat-where-we-touch-grass channel. 
 
 
 
-❌
+
