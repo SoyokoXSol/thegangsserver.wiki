@@ -13,7 +13,7 @@ Christmas 2023 | 51 | ❌ | Joined The Gangs Server before December 26, 2023 at 
 Easter 2024 | 154 | ❌ | Joined The Gangs Server before March 31, 2024 at 11 PM ET. Part of The Gangs Server Easter Event 2024.
 1 Year Veteran | 322 | ❌ | Joined The Gangs Server before August 16, 2024 at 12 AM ET. Part of The Gangs Server 1 Year Anniversary event. 
 Halloween 2024 | 329 | ❌ | Joined The Gangs Server before November 1, 2024 at 12 AM ET. Part of The Gangs Server Halloween Event 2024. 
-Thanksgiving 2024 | 335 | ❌ | Joined The Gangs Server before November 29, 2024. Part of The Gangs Server Thanksgiving Event 2024.
+Thanksgiving 2024 | 335 | ❌ | Joined The Gangs Server before November 29, 2024 at 12 AM ET. Part of The Gangs Server Thanksgiving Event 2024.
 
 # Staff Roles
 **These roles are staff roles. You can currently still be awarded them in The Gangs Server.**
