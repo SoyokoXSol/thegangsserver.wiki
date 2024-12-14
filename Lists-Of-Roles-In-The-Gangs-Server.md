@@ -12,6 +12,8 @@ Christmas 2023 | 51 | ❌ | Joined The Gangs Server before December 26, 2023 at 
 2023 Veteran | 83 | ❌ | Joined The Gangs Server before January 1, 2024 at 12 AM ET. Part of The Gangs Server New Years Event 2023.
 Easter 2024 | 154 | ❌ | Joined The Gangs Server before March 31, 2024 at 11 PM ET. Part of The Gangs Server Easter Event 2024.
 1 Year Veteran | 322 | ❌ | Joined The Gangs Server before August 16, 2024 at 12 AM ET. Part of The Gangs Server 1 Year Anniversary event. 
+Halloween 2024 | 329 | ❌ | Joined The Gangs Server before November 1, 2024 at 12 AM ET. Part of The Gangs Server Halloween Event 2024. 
+Thanksgiving 2024 | 335 | ❌ | Joined The Gangs Server before November 29, 2024. Part of The Gangs Server Thanksgiving Event 2024.
 
 # Staff Roles
 **These roles are staff roles. You can currently still be awarded them in The Gangs Server.**
@@ -22,6 +24,7 @@ Chief Executive Operator | 1 | ✅ | Have the server owner crown next to your na
 Chief Staff Officer | 1 | ✅ | Be in charge of the staff in The Gangs Server. Reserved and limited to only 1 user at a time.
 Chief Relations Officer | 1 | ✅ | Be in charge of partnerships and public relations in The Gangs Server. Reserved and limited to only 1 user at a time.
 Chief Security Officer | 1 | ✅ | Be in charge of Trust & Safety in The Gangs Server. Reserved and limited to only 1 user at a time.
+Noah's Workstation Staff | 4 | ✅ | Work at Noah's Workstation. Reserved and limited to official employees only. Can manage channels, roles, general server, messages, users, and more.
 Administration Team | 1 | ✅ | An administrator of The Gangs Server. Can manage channels, roles, general server, messages, users, and more.
 Moderation Team | 1 | ✅ | A moderator of The Gangs Server. In charge of keeping channels and server family friendly. Can manage messages, users, and more.
 Trial Moderator | 0 | ✅ | You're being tested to see if you can be a moderator in The Gangs Server. This can last up to a month. Can manage messages, and some users.
@@ -35,8 +38,8 @@ Retired Staff | 5 | ✅ | They are no longer a staff member in The Gangs Server,
 
 Role Name | Amount Awarded| Obtainable? | Description |
 -- | -- | -- | -- 
-Noted Member | 16 | ✅ | Be either a friend or a noted contributor to The Gangs Server. 
-Partners | 12 | ⏸️ | Partner with The Gangs Server. New applications have been paused as of August 27, 2024, but applications will reopen on December 1, 2024. 
+Noted Member | 17 | ✅ | Be either a friend or a noted contributor to The Gangs Server. 
+Partners | 12 | ⏸️ | Partner with The Gangs Server. New applications have been paused as of August 27, 2024, but applications will reopen on January 29, 2025.
 Touches Grass Everyday | 1 | ✅ | Touch grass at least 100 times across 30 separate days in in #the-chat-where-we-touch-grass channel. 
 
 
