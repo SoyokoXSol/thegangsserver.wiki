@@ -1,2 +1,4 @@
 > [!CAUTION]
-> **This article has been removed for concerns about the privacy of individuals who are underage. It will not be re-added.**
+> **On September 11, 2024, the Soyoko Boardrooms received several complaints and 2 cease & desist letters amid concerns about potentially private identifying information (PII) that was disclosed inside of this article. As of September 15, 2024, this article has been removed, and on October 18, 2024, we reached a settlement with the original case filers. Furthermore, on December 13, 2024, all revisions were hidden and the original name was redacted. This article will not be re-added.**
+
+**You can learn more about the incident regarding this article (here).**
