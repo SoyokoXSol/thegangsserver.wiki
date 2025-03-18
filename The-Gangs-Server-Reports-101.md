@@ -28,7 +28,7 @@ The first step to reporting someone is finding a message where that person broke
 - Do not have Not Safe for Work content in your profile picture or banner *(NSFW profile picture or banner)*
 - Do not send content that contains violence or gore *(Sending content that contains violence or gore)*
 - Do not impersonate a TGS staff member or Noah's Workstation official staff account *(Impersonating a staff member)*
-- Do not expose the private identifying information (PII) of you or others *(Exposing private identifying information, PII)
+- Do not expose the private identifying information (PII) of you or others *(Exposing private identifying information, PII)*
 - Do not mention self-harm or suicide, and do not attempt to normalize it *(They've mentioned self-harm or suicide)*
 - Do not distribute stolen personal information such as Credit Cards *(Distributing stolen personal information such as Credit Cards)*
 
