@@ -10,7 +10,7 @@ At The Gangs Server, we expect each member to follow our 4 rules provided to the
 > **It may take our moderation team up to 24 hours to respond to some reports, so please be patient. You will be notified in your Direct Messages by @Sapphire#8184 once action is taken on your report. Submitting multiple duplicate reports will not move your position in the report queue, nor will contacting any staff member regarding your open report.**
 
 ## Reporting Someone in The Gangs Server
-To report someone in The Gangs Server, you will need to use the slash command **/report.** Below, we'll show instructions with screenshots to help you on submit reports.
+To report someone in The Gangs Server, you will need to use the slash command **/report.** Below, we'll show instructions with screenshots to help you on submitting reports.
 
 > [!IMPORTANT]
 > **The only way to report members in The Gangs Server is through the slash command /report. Note that the command /reportmember has been deprecated and is no longer in use. If you are having trouble on executing the slash command, refer to steps below or contact an HR.**
