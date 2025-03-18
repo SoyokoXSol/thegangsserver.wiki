@@ -94,7 +94,7 @@ When your report is ignored, that means it's not valid, it's a spam or fraudulen
 ### Couldn't find user
 "Hmm... we couldn't find that user. Double check that you have typed the name correctly and that they are a member of The Gangs Server."
 
-*This means that the account username you entered while in the reporting doesn't exist in The Gangs Server. It might've been a typo, so double check that you have the right username, and that it is spelled correctly.*
+*This means that the account username you entered while in the reporting module doesn't exist in The Gangs Server. It might've been a typo, so double check that you have the right username, and that it is spelled correctly.*
 
 ### Unable to report due to HR status
 "This user can't be reported via the reporting system because they are an HR. For reports on HRs, please contact @roxomaner."
