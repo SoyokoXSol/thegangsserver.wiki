@@ -127,6 +127,6 @@ When your report is ignored, that means it's not valid, it's a spam or fraudulen
 *Your account has either been suspended in The Gangs Server or you have lost your reporting abilities as a result of violating our Guidelines. Contact an HR in The Gangs Server on more information on your suspension/ban. You can join our support server [here](https://discord.gg/vUzyCJHY).*
 
 # WHOA!
-This is the end. If you read all of this, now that's a feat. If you have any questions, comments, or want to leave feedback on our articles, please reach out to an HR in The Gangs Server! We hope to see you around here soon! Oh and by the way, you should check out one of our other articles, there's not as boring as this one.
+This is the end. If you read all of this, now that's a feat. If you have any questions, comments, or want to leave feedback on our articles, please reach out to an HR in The Gangs Server! We hope to see you around here soon! Oh and by the way, you should check out one of our other articles, they're not as boring as this one.
 
 *Quick Note — This article was not created, edited, produced, or changed under the Soyoko Boardrooms. This article was published and made by The Gangs Server and their representatives.*
