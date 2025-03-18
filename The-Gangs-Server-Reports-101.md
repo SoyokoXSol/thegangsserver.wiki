@@ -32,7 +32,7 @@ The first step to reporting someone is finding a message where that person broke
 - Do not mention self-harm or suicide, and do not attempt to normalize it *(They've mentioned self-harm or suicide)*
 - Do not distribute stolen personal information such as Credit Cards *(Distributing stolen personal information such as Credit Cards)*
 
-If you find someone to be in violation of one or more of the guidelines above, you can report them in The Gangs Server. Note: if you are reporting someone for one or more violations, each violation must be submitted in separate reports. 
+If you find someone to be in violation of one or more of the guidelines above, you can report them in The Gangs Server. Note: if you are reporting someone for more than one violation, each violation must be submitted in separate reports. 
 
 Below is a detailed step-by-step tutorial on how to report a member in The Gangs Server.
 
