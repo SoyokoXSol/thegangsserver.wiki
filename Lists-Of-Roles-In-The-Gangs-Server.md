@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **We know viewers of the wiki loved this article, and we are working on updating it to meet the new standard of The Gangs Server! Be on the lookout for changes coming to this article in the couple next days.**
+
 # Legacy Roles
 **These roles are legacy roles. They can no longer be obtained.**
 
