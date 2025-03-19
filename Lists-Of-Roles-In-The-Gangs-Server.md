@@ -27,11 +27,11 @@ Chief Executive Operator | 1 | ✅ | Have the server owner crown next to your na
 Chief Staff Officer | 1 | ✅ | Be in charge of the staff in The Gangs Server. Reserved and limited to only 1 user at a time.
 Chief Relations Officer | 1 | ✅ | Be in charge of partnerships and public relations in The Gangs Server. Reserved and limited to only 1 user at a time.
 Chief Security Officer | 1 | ✅ | Be in charge of Trust & Safety in The Gangs Server. Reserved and limited to only 1 user at a time.
-Noah's Workstation Staff | 4 | ✅ | Work at Noah's Workstation. Reserved and limited to official employees only. Can manage channels, roles, general server, messages, users, and more.
+Noah's Workstation Staff | 9 | ✅ | Work at Noah's Workstation. Reserved and limited to official employees only. Can manage channels, roles, general server, messages, users, and more.
 Administration Team | 1 | ✅ | An administrator of The Gangs Server. Can manage channels, roles, general server, messages, users, and more.
-Moderation Team | 1 | ✅ | A moderator of The Gangs Server. In charge of keeping channels and server family friendly. Can manage messages, users, and more.
+Moderation Team | 2 | ✅ | A moderator of The Gangs Server. In charge of keeping channels and server family friendly. Can manage messages, users, and more.
 Trial Moderator | 0 | ✅ | You're being tested to see if you can be a moderator in The Gangs Server. This can last up to a month. Can manage messages, and some users.
-Staff Assistant | 4 | ✅ | An assistant to staff members. Can be obtained by an accepted application and that they've passed the quiz. Can manage users, but limited.
+Staff Assistant | 2 | ✅ | An assistant to staff members. Can be obtained by an accepted application and that they've passed the quiz. Can manage users, but limited.
 Allied Representative | 2 | ✅ | In charge of promoting The Gangs Server, talking about The Gangs Server to potential partners, and answering member queries. Has same permissions as Staff Assistant. Can be obtained by an accepted application.
 Ambassador | 0 | ⏸️ | Tasked to greet new members and answer any questions or queries made by members. Has same permissions as Staff Assistant. The ambassador applications are currently paused, but can still be obtained by a failed staff application.
 Retired Staff | 5 | ✅ | They are no longer a staff member in The Gangs Server, but they were at some point. Can be obtained by resigning, and sometimes being demoted for inactivity. Has same permissions as Staff Assistant.
