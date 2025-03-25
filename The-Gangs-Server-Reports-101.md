@@ -119,7 +119,7 @@ When your report is ignored, that means it's not valid, it's a spam or fraudulen
 ### You've just created a report
 "You have just created a report. Please wait before creating another one."
 
-*As a security measure, we limit how many reports you can send in a period of time. Wait a few minutes, and then try to submit your report again.*
+*As a security measure, we limit how many reports you can create in a period of time. Wait a few minutes, and then try to submit your report again.*
 
 ### You are not allowed to report users
 "Your report was unable to be created because you are not allowed to report users."
