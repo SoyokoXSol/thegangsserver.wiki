@@ -61,7 +61,7 @@ You can also add a comment to your report. It's optional - no pressure; though a
 
 ![image](https://github.com/user-attachments/assets/1b7acaf5-8bd0-4101-82fd-2ebf9f474179)
 
-## Attaching an Attachment 
+### Attaching an Attachment 
 Though optional, it's a good idea to add an attachment to your report. This can also help our team better respond to your report and assess the report better.
 
 ![image](https://github.com/user-attachments/assets/00149726-daab-4f92-b2d7-a703261a81c4)
