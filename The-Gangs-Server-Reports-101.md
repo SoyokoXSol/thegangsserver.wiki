@@ -52,7 +52,7 @@ First, we need to enter the perpetrators username. This can be done easily by vi
 ![image](https://github.com/user-attachments/assets/6782e87b-e623-409d-b513-8f5985fda6af)
 
 ### Selecting the Report Reason
-Next, we need to select a reason for this report As previously described, this user was spamming, so we'll select spamming. Make sure you have selected the correct reason before you report!
+Next, we need to select a reason for this report. As previously described, this user was spamming, so we'll select spamming. Make sure you have selected the correct reason before you report!
 
 ![image](https://github.com/user-attachments/assets/39f52e31-370d-4978-9aea-8b1acf70ad15)
 
