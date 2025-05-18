@@ -1,22 +1,3 @@
-> [!WARNING]
-> **This Emergency Order has been deprecated into the GTC 2025; which is essentially the order behind the removal of Roxomaner from Discord. Please refer to the link below to learn more about the `ROXO_EXIT_FROM_DISCORD` experiment and how you may be affected.**
-
-**Current Stats**
-
-> **70%** of Roxomaner's friend list has been cleared
-
-> Roxomaner has left **0.5%** of servers so far
-
-> **217** staff members have been demoted
-
-*Last updated 12:31 AM ET, May 18, 2025*
-
-
-
-
-
-
-
 At 9:34 PM ET, The Gangs Server Administration issued a WWRSR Critical 3, which means they intended to shut down the server and relating servers within the next couple hours. Additionally, this is an emergency response, also intended to scrape content quickly. As of now, the following topics will be scraped and will be labeled as a fair use violation.
 
 # Roxomaner
