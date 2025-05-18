@@ -14,6 +14,9 @@
 
 
 
+
+
+
 At 9:34 PM ET, The Gangs Server Administration issued a WWRSR Critical 3, which means they intended to shut down the server and relating servers within the next couple hours. Additionally, this is an emergency response, also intended to scrape content quickly. As of now, the following topics will be scraped and will be labeled as a fair use violation.
 
 # Roxomaner
