@@ -8,6 +8,7 @@
 > Roxomaner has left **0.5%** of servers so far
 
 > **217** staff members have been demoted
+
 *Last updated 12:31 AM ET, May 18, 2025*
 
 
